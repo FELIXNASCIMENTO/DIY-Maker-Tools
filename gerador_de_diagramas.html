@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Diagramas de Ponto Cruz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h3>Ferramentas</h3>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="index.html">Página Inicial</a></li>
+                <li><a href="gerador_de_furos.html">Gerador de Furos de Ponto Cruz</a></li>
+                <li><a href="gerador_de_diagramas.html" class="active">Gerador de Diagramas de Ponto Cruz</a></li>
+                <li><a href="#" class="disabled">Outra Ferramenta (Em Breve)</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <div class="tool-container">
+            <header>
+                <h1>Gerador de Diagramas de Ponto Cruz</h1>
+                <p>Crie seus próprios designs coloridos, ponto por ponto, e baixe o diagrama.</p>
+            </header>
+
+            <section class="controls">
+                <div class="control-group">
+                    <label for="colunas">Colunas (largura):</label>
+                    <input type="number" id="colunas" value="20" min="1" max="100" step="1">
+                </div>
+
+                <div class="control-group">
+                    <label for="linhas">Linhas (altura):</label>
+                    <input type="number" id="linhas" value="20" min="1" max="100" step="1">
+                </div>
+
+                <div class="control-group">
+                    <label for="cor">Escolha a cor do ponto:</label>
+                    <input type="color" id="cor" value="#ff0000">
+                </div>
+            </section>
+            
+            <section class="preview">
+                <h2>Área de Desenho</h2>
+                <div id="grid-container">
+                    </div>
+            </section>
+
+            <button id="download-btn">Baixar SVG</button>
+        </div>
+    </main>
+
+    <script src="gerador_de_diagramas.js"></script> 
+
+</body>
+</html>
